@@ -1,0 +1,116 @@
+/* =========================
+   Admin Bookings Page
+   White + Orange Theme
+========================= */
+
+.bookings-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.bookings-title {
+  text-align: center;
+  color: #ff6600;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* ================= TABLE ================= */
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+  font-size: 0.95rem;
+}
+
+.bookings-table th,
+.bookings-table td {
+  padding: 12px 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.bookings-table th {
+  background-color: #ff6600;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.booking-row:hover {
+  background-color: #fff3e0; /* light orange hover */
+}
+
+/* ================= STATUS ================= */
+.booking-status {
+  font-weight: 600;
+}
+
+.status-confirmed {
+  color: green;
+}
+
+.status-paid {
+  color: orange;
+}
+
+.status-cancelled {
+  color: red;
+}
+
+/* ================= BUTTONS ================= */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-confirm {
+  background-color: #ff6600;
+  color: #fff;
+}
+
+.btn-confirm:hover {
+  background-color: #e65c00;
+}
+
+.btn-view {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.btn-view:hover {
+  background-color: #388e3c;
+}
+
+/* ================= PASSENGERS LIST ================= */
+.passengers-section {
+  margin-top: 30px;
+}
+
+.passengers-title {
+  color: #ff6600;
+  margin-bottom: 15px;
+}
+
+.passengers-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.passenger-item {
+  background-color: #fff3e0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}

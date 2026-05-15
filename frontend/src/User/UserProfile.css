@@ -1,0 +1,74 @@
+/* =========================
+   USER PROFILE PAGE
+   ========================= */
+
+.user-profile-container {
+  max-width: 520px;
+  margin: 50px auto;
+  padding: 25px 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Title */
+.user-profile-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #ff8c00; /* ORANGE */
+}
+
+/* Profile details */
+.user-profile-details p {
+  font-size: 15px;
+  color: #2c3e50;
+  margin: 8px 0;
+}
+
+.user-profile-details b {
+  color: #34495e;
+}
+
+/* Divider */
+.user-profile-divider {
+  margin: 20px 0;
+  border: none;
+  height: 1px;
+  background: #eee;
+}
+
+/* Logout Button */
+.user-logout-btn {
+  width: 100%;
+  background: #e74c3c;
+  color: #ffffff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+
+.user-logout-btn:hover {
+  background: #c0392b;
+  transform: scale(1.02);
+}
+
+/* Loading text */
+.user-profile-loading {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .user-profile-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}

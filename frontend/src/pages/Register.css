@@ -1,0 +1,102 @@
+.form-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.form-container h2 {
+  font-size: 2rem;
+  color: #ff6600;
+  margin-bottom: 25px;
+}
+
+.role-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.role-tabs button {
+  padding: 8px 20px;
+  border: 1px solid #ff6600;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #ff6600;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.role-tabs button.active,
+.role-tabs button:hover {
+  background-color: #ff6600;
+  color: #ffffff;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #ff6600;
+  outline: none;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff6600;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #e65c00;
+}
+
+.form-container p {
+  margin-top: 20px;
+  color: #555555;
+}
+
+.form-container .link {
+  color: #ff6600;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.form-container .link:hover {
+  color: #e65c00;
+}
+
+
+

@@ -1,0 +1,82 @@
+/* =========================
+   Landing Page CSS
+   White + Orange Theme
+========================= */
+
+/* Hero Section */
+.hero {
+  background-color: #ffffff; /* White background */
+  text-align: center;
+  padding: 80px 20px;
+  color: #333333; /* Dark text for readability */
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ff6600; /* Orange highlight */
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555555;
+}
+
+/* Features Section */
+.features {
+  background-color: #fdf6f0; /* Very light orange tint */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #ff6600; /* Orange heading */
+}
+
+/* Cards Container */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Individual Card */
+.card {
+  background-color: #ffffff; /* White card */
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 280px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Icons */
+.card .icon {
+  font-size: 3rem;
+  color: #ff6600; /* Orange icons */
+  margin-bottom: 15px;
+}
+
+/* Card Headings */
+.card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #333333;
+}
+
+/* Card Paragraph */
+.card p {
+  font-size: 1rem;
+  color: #555555;
+  line-height: 1.6;
+}
+
+

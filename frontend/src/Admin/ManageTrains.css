@@ -1,0 +1,119 @@
+/* =========================
+   Manage Trains CSS
+   White + Orange Theme
+========================= */
+
+.manage-trains-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.manage-trains-container h2 {
+  font-size: 2rem;
+  color: #ff6600;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.manage-trains-container h3 {
+  margin-top: 40px;
+  color: #ff6600;
+  margin-bottom: 20px;
+}
+
+/* ================= TABLE ================= */
+.train-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+.train-table th,
+.train-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.train-table th {
+  background-color: #ff6600;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.train-table tbody tr:hover {
+  background-color: #fff3e0; /* light orange on hover */
+}
+
+/* Action Buttons */
+.train-table button {
+  padding: 6px 12px;
+  margin: 0 3px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.train-table button:first-child {
+  background-color: #ff6600;
+  color: #ffffff;
+}
+
+.train-table button:first-child:hover {
+  background-color: #e65c00;
+}
+
+.train-table button:last-child {
+  background-color: #d32f2f;
+  color: #ffffff;
+}
+
+.train-table button:last-child:hover {
+  background-color: #b71c1c;
+}
+
+/* ================= FORM ================= */
+.train-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.train-form input,
+.train-form select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.train-form input:focus,
+.train-form select:focus {
+  border-color: #ff6600;
+  outline: none;
+}
+
+/* Submit Button */
+.train-form button {
+  grid-column: 1 / -1;
+  padding: 12px;
+  background-color: #ff6600;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.train-form button:hover {
+  background-color: #e65c00;
+}
+

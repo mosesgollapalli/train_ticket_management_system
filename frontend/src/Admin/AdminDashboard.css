@@ -1,0 +1,56 @@
+/* =========================
+   Admin Dashboard CSS
+   White + Orange Theme
+========================= */
+
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 2.2rem;
+  color: #ff6600; /* Orange heading */
+  margin-bottom: 40px;
+}
+
+/* Dashboard Cards Container */
+.dashboard-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Individual Card */
+.dashboard-card {
+  flex: 1 1 250px;
+  background-color: #ffffff; /* White card */
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Emoji/Icon */
+.dashboard-card h2 {
+  margin-top: 15px;
+  font-size: 1.4rem;
+  color: #ff6600;
+}
+
+.dashboard-card p {
+  margin-top: 10px;
+  color: #555555;
+  font-size: 1rem;
+  line-height: 1.4;
+}

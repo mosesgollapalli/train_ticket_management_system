@@ -1,0 +1,48 @@
+/* =========================
+   Landing Page Navbar
+   White + Orange Theme
+========================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #ffffff; /* White background */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ff6600; /* Orange logo */
+  cursor: pointer;
+}
+
+/* Links Container */
+.navbar .links {
+  display: flex;
+  gap: 25px;
+}
+
+/* Navbar Links */
+.navbar .links a {
+  text-decoration: none;
+  font-size: 1rem;
+  color: #333333; /* Dark text for readability */
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar .links a:hover {
+  background-color: #ff6600; /* Orange background on hover */
+  color: #ffffff; /* White text on hover */
+}
+
+
+

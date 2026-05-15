@@ -1,0 +1,91 @@
+/* =========================
+   My Bookings Page
+========================= */
+
+.my-bookings-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.my-bookings-container h2 {
+  color: #ff6600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.booking-card {
+  border: 1px solid #ffcc99;
+  background-color: #fff8f0;
+  border-radius: 8px;
+  margin: 15px 0;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.booking-card h3 {
+  color: #ff6600;
+  margin-bottom: 8px;
+}
+
+.booking-card p {
+  margin: 4px 0;
+  color: #333;
+}
+
+.booking-card hr {
+  border: 0.5px solid #ffcc99;
+  margin: 10px 0;
+}
+
+.booking-card h4 {
+  margin-bottom: 8px;
+  color: #ff6600;
+}
+
+.booking-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.booking-card ul li {
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.booking-card strong {
+  color: #ff6600;
+}
+
+.payment-pending {
+  color: red;
+  font-weight: bold;
+}
+.cancel-btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background-color: #c0392b;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .booking-card {
+    padding: 15px;
+  }
+}

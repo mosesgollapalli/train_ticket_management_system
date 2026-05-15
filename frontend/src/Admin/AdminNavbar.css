@@ -1,0 +1,63 @@
+/* =========================
+   Admin Navbar CSS
+   White + Orange Theme
+========================= */
+
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo / Title */
+.app-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ff6600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: default;
+}
+
+/* Navigation Links */
+.admin-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-links li {
+  position: relative;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-link:hover {
+  background-color: #ff6600;
+  color: #ffffff;
+}
+
+.nav-link.active {
+  background-color: #ff6600;
+  color: #ffffff;
+}

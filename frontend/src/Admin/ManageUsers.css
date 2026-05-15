@@ -1,0 +1,85 @@
+/* =========================
+   MANAGE USERS PAGE
+   ========================= */
+
+.manage-users-container {
+  padding: 30px 25px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 70px);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Page Title */
+.manage-users-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #2c3e50;
+}
+
+/* Table Wrapper */
+.manage-users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Table Head */
+.manage-users-table thead {
+  background: #ff8c00; /* ORANGE */
+  color: white;
+}
+
+.manage-users-table th {
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+}
+
+/* Table Body */
+.manage-users-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #34495e;
+  border-bottom: 1px solid #eee;
+}
+
+.manage-users-table tbody tr:hover {
+  background: #fff6ec;
+}
+
+/* Empty row */
+.manage-users-empty {
+  text-align: center;
+  padding: 20px;
+  font-weight: 500;
+  color: #777;
+}
+
+/* Delete Button */
+.delete-user-btn {
+  background: #e74c3c;
+  color: #ffffff;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+
+.delete-user-btn:hover {
+  background: #c0392b;
+  transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .manage-users-table th,
+  .manage-users-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
